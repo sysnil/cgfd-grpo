@@ -1,0 +1,14 @@
+{
+  "benchmark": "aime25",
+  "run": "r4_cliphigh_qwen35_4b",
+  "n_problems": 30,
+  "n_samples": 16,
+  "pass@1": 0.0875,
+  "pass@8": 0.11666666666666667,
+  "pass@16": 0.13333333333333333,
+  "maj@n": 0.13333333333333333,
+  "MDiv": 0.050442942728598915,
+  "n_probs_with_ge2_correct": 3,
+  "all_raw_cos_dist": 0.06503725809355577,
+  "elapsed_sec": 902.5
+}

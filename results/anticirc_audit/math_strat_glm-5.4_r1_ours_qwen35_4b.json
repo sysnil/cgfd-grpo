@@ -1,0 +1,850 @@
+{
+  "summary": {
+    "run": "r1_ours_qwen35_4b",
+    "model": "glm-5.4",
+    "n_hard_with_ge2_correct": 50,
+    "n_valid": 48,
+    "mean_n_correct": 6.625,
+    "mean_distinct_strategies": 1.25,
+    "mean_strategy_ratio": 0.21904761904761905,
+    "pct_multi_strategy": 0.22916666666666666
+  },
+  "records": [
+    {
+      "id": "math500_1",
+      "level": 5,
+      "n_correct": 7,
+      "groups": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "num_distinct": 1
+    },
+    {
+      "id": "math500_7",
+      "level": 4,
+      "n_correct": 8,
+      "groups": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      ],
+      "num_distinct": 1
+    },
+    {
+      "id": "math500_12",
+      "level": 5,
+      "n_correct": 6,
+      "groups": [
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          1
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "num_distinct": 3
+    },
+    {
+      "id": "math500_15",
+      "level": 5,
+      "n_correct": 6,
+      "groups": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "num_distinct": 1
+    },
+    {
+      "id": "math500_17",
+      "level": 4,
+      "n_correct": 4,
+      "groups": [
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "num_distinct": 1
+    },
+    {
+      "id": "math500_22",
+      "level": 5,
+      "n_correct": 6,
+      "groups": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "num_distinct": 1
+    },
+    {
+      "id": "math500_23",
+      "level": 5,
+      "n_correct": 8,
+      "groups": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      ],
+      "num_distinct": 1
+    },
+    {
+      "id": "math500_24",
+      "level": 5,
+      "n_correct": 6,
+      "groups": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "num_distinct": 1
+    },
+    {
+      "id": "math500_25",
+      "level": 5,
+      "n_correct": 3,
+      "groups": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "num_distinct": 1
+    },
+    {
+      "id": "math500_31",
+      "level": 4,
+      "n_correct": 8,
+      "groups": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      ],
+      "num_distinct": 1
+    },
+    {
+      "id": "math500_32",
+      "level": 4,
+      "n_correct": 8,
+      "groups": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      ],
+      "num_distinct": 1
+    },
+    {
+      "id": "math500_33",
+      "level": 4,
+      "n_correct": 7,
+      "groups": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "num_distinct": 2
+    },
+    {
+      "id": "math500_34",
+      "level": 4,
+      "n_correct": 8,
+      "groups": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      ],
+      "num_distinct": 1
+    },
+    {
+      "id": "math500_41",
+      "level": 4,
+      "n_correct": 2,
+      "groups": [
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ],
+      "num_distinct": 2
+    },
+    {
+      "id": "math500_44",
+      "level": 5,
+      "n_correct": 8,
+      "groups": [
+        [
+          0,
+          1,
+          3,
+          4
+        ],
+        [
+          2,
+          5,
+          6,
+          7
+        ]
+      ],
+      "num_distinct": 2
+    },
+    {
+      "id": "math500_47",
+      "level": 5,
+      "n_correct": 7,
+      "groups": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "num_distinct": 1
+    },
+    {
+      "id": "math500_49",
+      "level": 4,
+      "n_correct": 8,
+      "groups": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      ],
+      "num_distinct": 1
+    },
+    {
+      "id": "math500_52",
+      "level": 5,
+      "n_correct": 8,
+      "groups": [
+        [
+          0,
+          2,
+          3,
+          7
+        ],
+        [
+          1,
+          4,
+          5,
+          6
+        ]
+      ],
+      "num_distinct": 2
+    },
+    {
+      "id": "math500_55",
+      "level": 4,
+      "n_correct": 8,
+      "groups": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      ],
+      "num_distinct": 1
+    },
+    {
+      "id": "math500_62",
+      "level": 5,
+      "n_correct": 5,
+      "groups": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      "num_distinct": 1
+    },
+    {
+      "id": "math500_63",
+      "level": 5,
+      "n_correct": 2,
+      "groups": [
+        [
+          0,
+          1
+        ]
+      ],
+      "num_distinct": 1
+    },
+    {
+      "id": "math500_67",
+      "level": 4,
+      "n_correct": 8,
+      "groups": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      ],
+      "num_distinct": 1
+    },
+    {
+      "id": "math500_68",
+      "level": 4,
+      "n_correct": 3,
+      "groups": null,
+      "num_distinct": null
+    },
+    {
+      "id": "math500_69",
+      "level": 4,
+      "n_correct": 7,
+      "groups": [
+        [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1
+        ]
+      ],
+      "num_distinct": 2
+    },
+    {
+      "id": "math500_73",
+      "level": 4,
+      "n_correct": 8,
+      "groups": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      ],
+      "num_distinct": 1
+    },
+    {
+      "id": "math500_75",
+      "level": 4,
+      "n_correct": 8,
+      "groups": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "num_distinct": 2
+    },
+    {
+      "id": "math500_82",
+      "level": 5,
+      "n_correct": 4,
+      "groups": [
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "num_distinct": 1
+    },
+    {
+      "id": "math500_84",
+      "level": 4,
+      "n_correct": 8,
+      "groups": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      ],
+      "num_distinct": 1
+    },
+    {
+      "id": "math500_85",
+      "level": 4,
+      "n_correct": 8,
+      "groups": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      ],
+      "num_distinct": 1
+    },
+    {
+      "id": "math500_89",
+      "level": 4,
+      "n_correct": 5,
+      "groups": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      "num_distinct": 1
+    },
+    {
+      "id": "math500_92",
+      "level": 4,
+      "n_correct": 8,
+      "groups": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      ],
+      "num_distinct": 1
+    },
+    {
+      "id": "math500_93",
+      "level": 4,
+      "n_correct": 3,
+      "groups": [
+        [
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "num_distinct": 2
+    },
+    {
+      "id": "math500_112",
+      "level": 4,
+      "n_correct": 8,
+      "groups": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      ],
+      "num_distinct": 1
+    },
+    {
+      "id": "math500_124",
+      "level": 4,
+      "n_correct": 7,
+      "groups": [
+        [
+          0,
+          4,
+          6
+        ],
+        [
+          1,
+          2,
+          3,
+          5
+        ]
+      ],
+      "num_distinct": 2
+    },
+    {
+      "id": "math500_125",
+      "level": 4,
+      "n_correct": 8,
+      "groups": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      ],
+      "num_distinct": 1
+    },
+    {
+      "id": "math500_129",
+      "level": 5,
+      "n_correct": 4,
+      "groups": null,
+      "num_distinct": null
+    },
+    {
+      "id": "math500_130",
+      "level": 4,
+      "n_correct": 7,
+      "groups": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "num_distinct": 1
+    },
+    {
+      "id": "math500_131",
+      "level": 4,
+      "n_correct": 8,
+      "groups": [
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          6,
+          7
+        ]
+      ],
+      "num_distinct": 2
+    },
+    {
+      "id": "math500_134",
+      "level": 4,
+      "n_correct": 8,
+      "groups": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      ],
+      "num_distinct": 1
+    },
+    {
+      "id": "math500_135",
+      "level": 5,
+      "n_correct": 8,
+      "groups": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      ],
+      "num_distinct": 1
+    },
+    {
+      "id": "math500_137",
+      "level": 4,
+      "n_correct": 3,
+      "groups": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "num_distinct": 1
+    },
+    {
+      "id": "math500_140",
+      "level": 4,
+      "n_correct": 7,
+      "groups": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "num_distinct": 1
+    },
+    {
+      "id": "math500_142",
+      "level": 5,
+      "n_correct": 5,
+      "groups": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      "num_distinct": 1
+    },
+    {
+      "id": "math500_151",
+      "level": 5,
+      "n_correct": 7,
+      "groups": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "num_distinct": 1
+    },
+    {
+      "id": "math500_153",
+      "level": 4,
+      "n_correct": 7,
+      "groups": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "num_distinct": 1
+    },
+    {
+      "id": "math500_155",
+      "level": 4,
+      "n_correct": 8,
+      "groups": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      ],
+      "num_distinct": 1
+    },
+    {
+      "id": "math500_158",
+      "level": 4,
+      "n_correct": 6,
+      "groups": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "num_distinct": 1
+    },
+    {
+      "id": "math500_159",
+      "level": 4,
+      "n_correct": 8,
+      "groups": [
+        [
+          0,
+          1,
+          3,
+          4,
+          6,
+          7
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "num_distinct": 2
+    },
+    {
+      "id": "math500_163",
+      "level": 5,
+      "n_correct": 8,
+      "groups": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      ],
+      "num_distinct": 1
+    },
+    {
+      "id": "math500_165",
+      "level": 4,
+      "n_correct": 5,
+      "groups": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      "num_distinct": 1
+    }
+  ]
+}

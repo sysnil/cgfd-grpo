@@ -1,0 +1,14 @@
+{
+  "benchmark": "amc23",
+  "run": "r4_cliphigh_qwen35_4b",
+  "n_problems": 40,
+  "n_samples": 16,
+  "pass@1": 0.428125,
+  "pass@8": 0.5948232323232323,
+  "pass@16": 0.65,
+  "maj@n": 0.6,
+  "MDiv": 0.04474391885425733,
+  "n_probs_with_ge2_correct": 23,
+  "all_raw_cos_dist": 0.05486984453164041,
+  "elapsed_sec": 1199.0
+}

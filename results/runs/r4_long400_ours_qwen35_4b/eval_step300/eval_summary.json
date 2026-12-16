@@ -1,0 +1,30 @@
+{
+  "model_path": "Qwen/Qwen3.5-4B",
+  "adapter_path": "results/runs/r4_long400_ours_qwen35_4b/checkpoint-300",
+  "elapsed_sec": 2712.1,
+  "math": {
+    "n": 200,
+    "k": 8,
+    "pass@1": 0.664375,
+    "pass@4": 0.7598571428571429,
+    "pass@8": 0.78,
+    "maj@8": 0.765,
+    "all_raw_cos_dist": 0.07658988286275417,
+    "correct_skel_cos_dist": 0.06864234298122245,
+    "mean_char_len": 1211.391875
+  },
+  "cross_domain": {
+    "n": 100,
+    "k": 8,
+    "distinct_1": 0.49677863219472895,
+    "distinct_2": 0.7952485726039624,
+    "distinct_3": 0.8873589929322754,
+    "self_bleu4": 0.17840131969741857,
+    "sem_cos_dist": 0.17636865511536598,
+    "clusters_t20": 2.67,
+    "clusters_t25": 2.1,
+    "cluster_entropy_t20": 0.5854079838375328,
+    "cluster_entropy_t25": 0.40284188941149623,
+    "cross_prompt_cos_sim": 0.574110746383667
+  }
+}

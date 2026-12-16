@@ -1,0 +1,55 @@
+{
+  "run": "r2_ours_phi4_mini",
+  "model_path": "microsoft/Phi-4-mini-instruct",
+  "adapter_path": "results/runs/r2_ours_phi4_mini/final_adapter",
+  "math_temp": 0.7,
+  "reused_prefix": 200,
+  "elapsed_sec": 2310.2,
+  "n": 500,
+  "k": 8,
+  "pass@1": 0.57975,
+  "pass@4": 0.7303428571428572,
+  "pass@8": 0.782,
+  "maj@8": 0.692,
+  "all_raw_cos_dist": 0.06390731235221028,
+  "correct_skel_cos_dist": 0.05624028127270073,
+  "n_probs_with_ge2_correct": 352,
+  "mean_char_len": 1214.26025,
+  "by_level": {
+    "1": {
+      "n": 43,
+      "pass@1": 0.8662790697674418,
+      "pass@8": 0.9534883720930233,
+      "maj@8": 0.9302325581395349,
+      "correct_skel_cos_dist": 0.05702686929143965
+    },
+    "2": {
+      "n": 90,
+      "pass@1": 0.8083333333333333,
+      "pass@8": 0.9333333333333333,
+      "maj@8": 0.8888888888888888,
+      "correct_skel_cos_dist": 0.056269304642890705
+    },
+    "3": {
+      "n": 105,
+      "pass@1": 0.6845238095238095,
+      "pass@8": 0.8761904761904762,
+      "maj@8": 0.8285714285714286,
+      "correct_skel_cos_dist": 0.05565079814881425
+    },
+    "4": {
+      "n": 128,
+      "pass@1": 0.5341796875,
+      "pass@8": 0.7734375,
+      "maj@8": 0.65625,
+      "correct_skel_cos_dist": 0.0567381180129772
+    },
+    "5": {
+      "n": 134,
+      "pass@1": 0.2957089552238806,
+      "pass@8": 0.5597014925373134,
+      "maj@8": 0.41044776119402987,
+      "correct_skel_cos_dist": 0.0558060030534602
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "judge_model": "Qwen/Qwen3.6-27B",
+  "n_scored": 200,
+  "n_total": 200,
+  "mean_quality": 7.075,
+  "std_quality": 3.034695207100706,
+  "pct_ge7": 0.54,
+  "pct_le3": 0.18,
+  "elapsed_sec": 35.8
+}

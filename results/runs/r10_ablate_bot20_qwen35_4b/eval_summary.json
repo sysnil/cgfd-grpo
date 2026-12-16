@@ -1,0 +1,30 @@
+{
+  "model_path": "Qwen/Qwen3.5-4B",
+  "adapter_path": "results/runs/r10_ablate_bot20_qwen35_4b/final_adapter",
+  "elapsed_sec": 2667.0,
+  "math": {
+    "n": 200,
+    "k": 8,
+    "pass@1": 0.62375,
+    "pass@4": 0.7147142857142857,
+    "pass@8": 0.755,
+    "maj@8": 0.73,
+    "all_raw_cos_dist": 0.05289867472369224,
+    "correct_skel_cos_dist": 0.04303486345241359,
+    "mean_char_len": 1364.353125
+  },
+  "cross_domain": {
+    "n": 100,
+    "k": 8,
+    "distinct_1": 0.42359218731910625,
+    "distinct_2": 0.6900982512930716,
+    "distinct_3": 0.7928039099010816,
+    "self_bleu4": 0.30507902868197534,
+    "sem_cos_dist": 0.14662158597260713,
+    "clusters_t20": 2.14,
+    "clusters_t25": 1.79,
+    "cluster_entropy_t20": 0.41620444367425113,
+    "cluster_entropy_t25": 0.2999648712762393,
+    "cross_prompt_cos_sim": 0.5465717911720276
+  }
+}

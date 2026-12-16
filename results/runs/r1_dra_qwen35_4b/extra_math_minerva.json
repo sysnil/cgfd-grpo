@@ -1,0 +1,14 @@
+{
+  "benchmark": "minerva",
+  "run": "r1_dra_qwen35_4b",
+  "n_problems": 272,
+  "n_samples": 8,
+  "pass@1": 0.32766544117647056,
+  "pass@8": 0.4264705882352941,
+  "pass@16": null,
+  "maj@n": 0.35294117647058826,
+  "MDiv": 0.047913352032012954,
+  "n_probs_with_ge2_correct": 104,
+  "all_raw_cos_dist": 0.049153862279661766,
+  "elapsed_sec": 3879.6
+}

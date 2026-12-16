@@ -1,0 +1,55 @@
+{
+  "run": "r4_cliphigh_qwen35_4b",
+  "model_path": "Qwen/Qwen3.5-4B",
+  "adapter_path": "results/runs/r4_cliphigh_qwen35_4b/final_adapter",
+  "math_temp": 0.7,
+  "reused_prefix": 200,
+  "elapsed_sec": 1879.3,
+  "n": 500,
+  "k": 8,
+  "pass@1": 0.5955,
+  "pass@4": 0.6959142857142858,
+  "pass@8": 0.728,
+  "maj@8": 0.718,
+  "all_raw_cos_dist": 0.04087663693074137,
+  "correct_skel_cos_dist": 0.033191545769757434,
+  "n_probs_with_ge2_correct": 342,
+  "mean_char_len": 1447.65125,
+  "by_level": {
+    "1": {
+      "n": 43,
+      "pass@1": 0.875,
+      "pass@8": 0.9302325581395349,
+      "maj@8": 0.8837209302325582,
+      "correct_skel_cos_dist": 0.026742037502117455
+    },
+    "2": {
+      "n": 90,
+      "pass@1": 0.8069444444444445,
+      "pass@8": 0.9111111111111111,
+      "maj@8": 0.9111111111111111,
+      "correct_skel_cos_dist": 0.030342824952561916
+    },
+    "3": {
+      "n": 105,
+      "pass@1": 0.7,
+      "pass@8": 0.8095238095238095,
+      "maj@8": 0.8,
+      "correct_skel_cos_dist": 0.03436938755730369
+    },
+    "4": {
+      "n": 128,
+      "pass@1": 0.5693359375,
+      "pass@8": 0.7578125,
+      "maj@8": 0.7421875,
+      "correct_skel_cos_dist": 0.0350239049135284
+    },
+    "5": {
+      "n": 134,
+      "pass@1": 0.3069029850746269,
+      "pass@8": 0.44776119402985076,
+      "maj@8": 0.44776119402985076,
+      "correct_skel_cos_dist": 0.03778591064736247
+    }
+  }
+}

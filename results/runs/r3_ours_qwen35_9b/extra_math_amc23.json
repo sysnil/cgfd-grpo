@@ -1,0 +1,14 @@
+{
+  "benchmark": "amc23",
+  "run": "r3_ours_qwen35_9b",
+  "n_problems": 40,
+  "n_samples": 16,
+  "pass@1": 0.4578125,
+  "pass@8": 0.6496212121212122,
+  "pass@16": 0.675,
+  "maj@n": 0.675,
+  "MDiv": 0.0765236892665808,
+  "n_probs_with_ge2_correct": 26,
+  "all_raw_cos_dist": 0.08090624958276749,
+  "elapsed_sec": 2074.0
+}

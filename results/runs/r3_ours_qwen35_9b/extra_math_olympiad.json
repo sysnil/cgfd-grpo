@@ -1,0 +1,14 @@
+{
+  "benchmark": "olympiad",
+  "run": "r3_ours_qwen35_9b",
+  "n_problems": 674,
+  "n_samples": 8,
+  "pass@1": 0.36405786350148367,
+  "pass@8": 0.49851632047477745,
+  "pass@16": null,
+  "maj@n": 0.46735905044510384,
+  "MDiv": 0.06862189457213919,
+  "n_probs_with_ge2_correct": 303,
+  "all_raw_cos_dist": 0.08284946106296884,
+  "elapsed_sec": 10106.3
+}

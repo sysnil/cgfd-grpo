@@ -1,0 +1,30 @@
+{
+  "model_path": "Qwen/Qwen3.5-4B",
+  "adapter_path": "results/runs/r1_standard_qwen35_4b/final_adapter",
+  "elapsed_sec": 2789.0,
+  "math": {
+    "n": 200,
+    "k": 8,
+    "pass@1": 0.525,
+    "pass@4": 0.614,
+    "pass@8": 0.65,
+    "maj@8": 0.64,
+    "all_raw_cos_dist": 0.04421445321291685,
+    "correct_skel_cos_dist": 0.035884014012602466,
+    "mean_char_len": 1550.89125
+  },
+  "cross_domain": {
+    "n": 100,
+    "k": 8,
+    "distinct_1": 0.4985996289694457,
+    "distinct_2": 0.7996181473554185,
+    "distinct_3": 0.890980446011143,
+    "self_bleu4": 0.18742589658866343,
+    "sem_cos_dist": 0.18143510300666094,
+    "clusters_t20": 2.7,
+    "clusters_t25": 2.15,
+    "cluster_entropy_t20": 0.5944584386780938,
+    "cluster_entropy_t25": 0.41870578910036377,
+    "cross_prompt_cos_sim": 0.5709492564201355
+  }
+}

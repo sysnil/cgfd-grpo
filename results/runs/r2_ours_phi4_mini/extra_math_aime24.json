@@ -1,0 +1,14 @@
+{
+  "benchmark": "aime24",
+  "run": "r2_ours_phi4_mini",
+  "n_problems": 30,
+  "n_samples": 16,
+  "pass@1": 0.075,
+  "pass@8": 0.17997668997668997,
+  "pass@16": 0.23333333333333334,
+  "maj@n": 0.1,
+  "MDiv": 0.058514284901320934,
+  "n_probs_with_ge2_correct": 4,
+  "all_raw_cos_dist": 0.07173320489625136,
+  "elapsed_sec": 800.0
+}

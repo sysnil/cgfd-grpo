@@ -1,0 +1,93 @@
+{
+  "tag": "phi4_ours",
+  "model_path": "microsoft/Phi-4-mini-instruct",
+  "adapter_path": "results/runs/r2_ours_phi4_mini/final_adapter",
+  "judge_model": "glm-5.4",
+  "elapsed_sec": 299.0,
+  "surface_stats": {
+    "top20": {
+      "n": 5876,
+      "mean_entropy": 1.054745427756954,
+      "median_entropy": 0.8782720863819122,
+      "pct_num_op_latex": 31.824370319945537,
+      "pct_word_start": 53.40367597004765,
+      "pct_lowercase_subword": 3.2675289312457454
+    },
+    "rand20": {
+      "n": 5876,
+      "mean_entropy": 0.22973716339955408,
+      "median_entropy": 0.0005067749880254269,
+      "pct_num_op_latex": 61.7426820966644,
+      "pct_word_start": 20.830496936691627,
+      "pct_lowercase_subword": 9.904697072838665
+    },
+    "bot20": {
+      "n": 5876,
+      "mean_entropy": 2.3958582400654574e-06,
+      "median_entropy": 1.8082200767821632e-06,
+      "pct_num_op_latex": 75.23825731790333,
+      "pct_word_start": 2.1443158611300204,
+      "pct_lowercase_subword": 17.120490129339686
+    },
+    "q20_threshold": 7.272736638697097e-06,
+    "q80_threshold": 0.3550703525543213
+  },
+  "counts": {
+    "top20": {
+      "STRATEGY_FORK": 14,
+      "DISCOURSE_STEP": 25,
+      "ARITH_EXEC": 17,
+      "SYNTAX_FORMAT": 94,
+      "n_valid": 150
+    },
+    "rand20": {
+      "STRATEGY_FORK": 10,
+      "DISCOURSE_STEP": 1,
+      "ARITH_EXEC": 53,
+      "SYNTAX_FORMAT": 85,
+      "n_valid": 149
+    },
+    "bot20": {
+      "STRATEGY_FORK": 2,
+      "DISCOURSE_STEP": 0,
+      "ARITH_EXEC": 78,
+      "SYNTAX_FORMAT": 69,
+      "n_valid": 149
+    }
+  },
+  "percentages": {
+    "top20": {
+      "STRATEGY_FORK": 9.33,
+      "DISCOURSE_STEP": 16.67,
+      "ARITH_EXEC": 11.33,
+      "SYNTAX_FORMAT": 62.67,
+      "reasoning_fork_plus_discourse": 26.0,
+      "deterministic_arith_plus_syntax": 74.0
+    },
+    "rand20": {
+      "STRATEGY_FORK": 6.71,
+      "DISCOURSE_STEP": 0.67,
+      "ARITH_EXEC": 35.57,
+      "SYNTAX_FORMAT": 57.05,
+      "reasoning_fork_plus_discourse": 7.38,
+      "deterministic_arith_plus_syntax": 92.62
+    },
+    "bot20": {
+      "STRATEGY_FORK": 1.34,
+      "DISCOURSE_STEP": 0.0,
+      "ARITH_EXEC": 52.35,
+      "SYNTAX_FORMAT": 46.31,
+      "reasoning_fork_plus_discourse": 1.34,
+      "deterministic_arith_plus_syntax": 98.66
+    }
+  },
+  "chi2_3x4": {
+    "chi2": 96.67943687954947,
+    "p_value": 1.2355738967135526e-18,
+    "dof": 6
+  },
+  "chi2_top_vs_bot": {
+    "chi2": 77.00029369043725,
+    "p_value": 1.3499544515591753e-16
+  }
+}

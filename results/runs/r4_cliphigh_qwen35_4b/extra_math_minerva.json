@@ -1,0 +1,14 @@
+{
+  "benchmark": "minerva",
+  "run": "r4_cliphigh_qwen35_4b",
+  "n_problems": 272,
+  "n_samples": 8,
+  "pass@1": 0.30974264705882354,
+  "pass@8": 0.41911764705882354,
+  "pass@16": null,
+  "maj@n": 0.34191176470588236,
+  "MDiv": 0.03457529429873132,
+  "n_probs_with_ge2_correct": 99,
+  "all_raw_cos_dist": 0.0355290415832047,
+  "elapsed_sec": 2243.4
+}

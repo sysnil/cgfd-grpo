@@ -1,0 +1,30 @@
+{
+  "run": "r1_entropy_qwen35_4b",
+  "n_prompts": 50,
+  "k_judged": 4,
+  "tau": 0.2,
+  "judges": {
+    "q27b": {
+      "raw_mean": 4.92,
+      "distinct_at_4": 2.74,
+      "dedup_util_at_4": 3.3702,
+      "nb_util_p08_at_4": null,
+      "distinct_ge7_at_4": null,
+      "is_proxy": true
+    },
+    "glm54": {
+      "raw_mean": 4.809523809523809,
+      "distinct_at_4": 2.74,
+      "dedup_util_at_4": 3.433333333333333,
+      "nb_util_p08_at_4": 3.4352544414333033,
+      "distinct_ge7_at_4": 0.94
+    },
+    "kimi31": {
+      "raw_mean": 4.773684210526316,
+      "distinct_at_4": 2.74,
+      "dedup_util_at_4": 3.5925,
+      "nb_util_p08_at_4": 3.589305931948208,
+      "distinct_ge7_at_4": 0.98
+    }
+  }
+}

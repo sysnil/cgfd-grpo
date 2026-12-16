@@ -1,0 +1,30 @@
+{
+  "model_path": "Qwen/Qwen3.5-4B",
+  "adapter_path": "results/runs/r1_entropy_qwen35_4b/final_adapter",
+  "elapsed_sec": 2844.3,
+  "math": {
+    "n": 200,
+    "k": 8,
+    "pass@1": 0.0,
+    "pass@4": 0.0,
+    "pass@8": 0.0,
+    "maj@8": 0.0,
+    "all_raw_cos_dist": 0.3230883789807558,
+    "correct_skel_cos_dist": 0.0,
+    "mean_char_len": 1255.8175
+  },
+  "cross_domain": {
+    "n": 100,
+    "k": 8,
+    "distinct_1": 0.5455263339135143,
+    "distinct_2": 0.821194584633381,
+    "distinct_3": 0.8751169817233599,
+    "self_bleu4": 0.06341253546977949,
+    "sem_cos_dist": 0.2640716990828514,
+    "clusters_t20": 4.51,
+    "clusters_t25": 3.4,
+    "cluster_entropy_t20": 1.1905420214542777,
+    "cluster_entropy_t25": 0.8410062261415873,
+    "cross_prompt_cos_sim": 0.6231438517570496
+  }
+}

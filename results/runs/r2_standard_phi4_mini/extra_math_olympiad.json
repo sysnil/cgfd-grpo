@@ -1,0 +1,14 @@
+{
+  "benchmark": "olympiad",
+  "run": "r2_standard_phi4_mini",
+  "n_problems": 674,
+  "n_samples": 8,
+  "pass@1": 0.29080118694362017,
+  "pass@8": 0.46439169139465875,
+  "pass@16": null,
+  "maj@n": 0.36053412462908013,
+  "MDiv": 0.04990901306458537,
+  "n_probs_with_ge2_correct": 259,
+  "all_raw_cos_dist": 0.056866568739827206,
+  "elapsed_sec": 8968.2
+}

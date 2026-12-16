@@ -1,0 +1,14 @@
+{
+  "benchmark": "aime24",
+  "run": "r3_base_qwen35_9b",
+  "n_problems": 30,
+  "n_samples": 16,
+  "pass@1": 0.00625,
+  "pass@8": 0.042222222222222223,
+  "pass@16": 0.06666666666666667,
+  "maj@n": 0.06666666666666667,
+  "MDiv": 0.05506551265716553,
+  "n_probs_with_ge2_correct": 1,
+  "all_raw_cos_dist": 0.05288525074720383,
+  "elapsed_sec": 1713.5
+}

@@ -1,0 +1,14 @@
+{
+  "benchmark": "amc23",
+  "run": "r2_ours_phi4_mini",
+  "n_problems": 40,
+  "n_samples": 16,
+  "pass@1": 0.3375,
+  "pass@8": 0.6446076146076146,
+  "pass@16": 0.725,
+  "maj@n": 0.425,
+  "MDiv": 0.06185152229887468,
+  "n_probs_with_ge2_correct": 27,
+  "all_raw_cos_dist": 0.07142441081814468,
+  "elapsed_sec": 1031.8
+}

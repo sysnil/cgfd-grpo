@@ -1,0 +1,30 @@
+{
+  "run": "r2_ablate_no_div_qwen35_4b",
+  "n_prompts": 50,
+  "k_judged": 4,
+  "tau": 0.2,
+  "judges": {
+    "q27b": {
+      "raw_mean": 7.365,
+      "distinct_at_4": 2.16,
+      "dedup_util_at_4": 3.9771000000000005,
+      "nb_util_p08_at_4": null,
+      "distinct_ge7_at_4": null,
+      "is_proxy": true
+    },
+    "glm54": {
+      "raw_mean": 6.855670103092783,
+      "distinct_at_4": 2.16,
+      "dedup_util_at_4": 3.8258333333333336,
+      "nb_util_p08_at_4": 4.098644986449864,
+      "distinct_ge7_at_4": 1.58
+    },
+    "kimi31": {
+      "raw_mean": 6.717277486910994,
+      "distinct_at_4": 2.16,
+      "dedup_util_at_4": 3.905,
+      "nb_util_p08_at_4": 4.151201445347787,
+      "distinct_ge7_at_4": 1.54
+    }
+  }
+}

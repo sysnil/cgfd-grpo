@@ -1,0 +1,14 @@
+{
+  "benchmark": "olympiad",
+  "run": "r4_cliphigh_qwen35_4b",
+  "n_problems": 674,
+  "n_samples": 8,
+  "pass@1": 0.3288204747774481,
+  "pass@8": 0.443620178041543,
+  "pass@16": null,
+  "maj@n": 0.43026706231454004,
+  "MDiv": 0.041640698493929144,
+  "n_probs_with_ge2_correct": 271,
+  "all_raw_cos_dist": 0.054797451291647835,
+  "elapsed_sec": 5513.7
+}

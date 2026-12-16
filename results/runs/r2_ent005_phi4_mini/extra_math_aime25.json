@@ -1,0 +1,14 @@
+{
+  "benchmark": "aime25",
+  "run": "r2_ent005_phi4_mini",
+  "n_problems": 30,
+  "n_samples": 16,
+  "pass@1": 0.03125,
+  "pass@8": 0.10555555555555556,
+  "pass@16": 0.13333333333333333,
+  "maj@n": 0.06666666666666667,
+  "MDiv": 0.08063070476055145,
+  "n_probs_with_ge2_correct": 3,
+  "all_raw_cos_dist": 0.07481226759652297,
+  "elapsed_sec": 868.5
+}
