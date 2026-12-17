@@ -72,24 +72,32 @@
   <em><b>Figure 2 (Paper Fig. 1):</b> <b>(a)</b> On <code>Qwen3.5-4B</code>, CGFD-GRPO dominates the accuracy–utility Pareto frontier between full MATH-500 <code>pass@8</code> and cross-domain NoveltyBench utility (neutral <code>GLM-5.4</code> / <code>Kimi-3.1</code> mean). <b>(b)</b> On <code>Phi-4-mini</code>, standard GRPO, DRA-GRPO, and Global Entropy collapse <code>−10.0 pts</code> below Base on AIME25, whereas CGFD-GRPO stays above Base across all five competition benchmarks.</em>
 </p>
 
-| Model | Method | MATH-500 p@1 | MATH-500 p@8 | MDiv (BGE) | NoveltyBench $\text{Cl}_{20}$ | DeBERTa D@8 | $\mathrm{Util}_{0.8}@4$ (GLM / Kimi) |
-| :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| **`Qwen3.5-4B`** | Base | 38.6 | 55.2 | 0.030 | 2.18 | 4.65 | 3.74 / 3.70 |
-| | Standard GRPO | 54.2 | 67.0 | 0.027 | 2.09 | 4.12 | 3.76 / 3.68 |
-| | Clip-Higher ($\epsilon_{\text{high}}=0.28$) | 59.0 | 72.8 | 0.044 | 2.26 | 4.38 | 3.83 / 3.71 |
-| | Global Ent ($\alpha=0.005$) | 61.1 | 72.2 | 0.042 | 2.34 | 4.30 | 3.92 / 3.79 |
-| | DRA-GRPO | 60.5 | 74.2 | 0.049 | 2.07 | 4.92 | 3.86 / 3.80 |
-| | **CGFD-GRPO (Ours)** | **63.5** | **79.0** | **0.067** | **2.65** | **5.40** | **4.02 / 4.03** |
-| **`Phi-4-mini`** | Base | 47.2 | 75.8 | 0.060 | 2.39 | 4.65 | 3.76 / 3.86 |
-| | Standard GRPO | 60.4 | 73.6 | 0.042 | 1.98 | 3.75 | 3.57 / 3.39 |
-| | DRA-GRPO | 54.4 | 71.2 | 0.055 | 2.21 | 4.02 | 3.70 / 3.55 |
-| | Global Ent ($\alpha=0.005$) | **61.0** | **74.4** | 0.048 | 2.13 | 4.04 | **3.76** / 3.57 |
-| | **CGFD-GRPO (Ours)** | 59.0 | 74.2 | **0.056** | **2.25** | **4.43** | 3.70 / **3.64** |
-| **`Qwen3.5-9B`** | Base | 42.9 | 56.2 | 0.026 | 2.30 | 4.31 | 3.89 / 3.94 |
-| | Standard GRPO | 61.4 | 68.6 | 0.031 | 2.26 | 3.63 | 3.68 / 3.64 |
-| | DRA-GRPO | 48.2 | 61.2 | 0.032 | 2.09 | 3.45 | 3.64 / 3.68 |
-| | Global Ent ($\alpha=0.005$) | **67.1** | **77.8** | 0.046 | **2.47** | 3.85 | **4.08 / 4.06** |
-| | **CGFD-GRPO (Ours)** | 63.3 | 77.2 | **0.069** | 2.33 | **4.01** | 3.92 / 3.92 |
+| Model | Method | MATH-500 p@1 | MATH-500 p@8 | MDiv (BGE) | NoveltyBench $\text{D2}$ | $\text{Cl}_{20}$ | DeBERTa D@8 | $\mathrm{Util}_{0.8}@4$ (GLM / Kimi) |
+| :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **`Qwen3.5-4B`** | Base | 42.7 | 54.8 | 0.025 | 0.690 | 2.02 | 4.34 | 3.72 / 3.72 |
+| | Standard GRPO | 54.2 | 67.0 | 0.027 | 0.694 | 2.09 | 4.12 | 3.75 / 3.66 |
+| | Clip-Higher ($\epsilon_{\text{high}}=0.28$) | 59.6 | 72.8 | 0.033 | 0.694 | 2.13 | 4.22 | 3.81 / 3.74 |
+| | Global Ent ($\alpha=0.005$) | 58.8 | 72.2 | 0.035 | 0.705 | 2.15 | 4.54 | 3.87 / 3.82 |
+| | DRA-GRPO | 61.5 | 74.2 | 0.046 | 0.704 | 2.07 | 4.50 | 3.86 / 3.80 |
+| | **CGFD-GRPO (Ours)** | **63.5** | **79.0** | **0.067** | **0.748** | **2.65** | **5.40** | **4.02 / 4.03** |
+| **`Phi-4-mini`** | Base | 53.7 | 77.2 | 0.060 | 0.683 | 2.39 | 4.48 | 3.90 / 3.86 |
+| | Standard GRPO | 59.4 | 77.2 | 0.042 | 0.668 | 1.98 | 4.15 | 3.53 / 3.39 |
+| | DRA-GRPO | 53.8 | **78.4** | **0.061** | 0.669 | 1.99 | 4.09 | 3.55 / 3.50 |
+| | Global Ent ($\alpha=0.005$) | **60.0** | **78.4** | 0.048 | 0.680 | 2.16 | 4.37 | **3.64** / 3.60 |
+| | **CGFD-GRPO (Ours)** | 58.0 | 78.2 | 0.056 | **0.686** | **2.25** | **4.43** | 3.56 / **3.64** |
+| **`Qwen3.5-9B`** | Base | 41.2 | 51.6 | 0.024 | 0.642 | 1.96 | 3.72 | 3.92 / 3.80 |
+| | Standard GRPO | 57.7 | 68.6 | 0.030 | 0.636 | 1.97 | 3.78 | 3.79 / 3.74 |
+| | DRA-GRPO | 47.2 | 58.4 | 0.028 | 0.660 | 1.95 | 3.66 | **3.95 / 3.88** |
+| | Global Ent ($\alpha=0.005$) | **65.3** | **77.8** | 0.040 | 0.669 | **2.07** | 3.97 | 3.91 / **3.88** |
+| | **CGFD-GRPO (Ours)** | 63.8 | 77.2 | **0.067** | **0.679** | 2.03 | **4.01** | 3.83 / 3.82 |
+
+### 1b. Multi-Seed Stability (`Qwen3.5-4B`, `seed ∈ {42, 123, 456}`, mean ± std)
+
+| Method | MATH p@1 | MATH p@8 | L5 p@8 | BGE MDiv | MPNet MDiv | DeBERTa D@8 | BGE $\mathrm{Util}_{0.8}@4$ (GLM / Kimi) | DeBERTa $\mathrm{Util}_{0.8}@4$ (GLM / Kimi) |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| Standard GRPO | 53.8 ± 2.4 | 66.7 ± 2.7 | 38.8 ± 3.4 | 0.0271 ± 0.0003 | 0.0404 ± 0.0010 | 4.29 ± 0.16 | 3.79 ± 0.07 / 3.73 ± 0.05 | 5.32 ± 0.14 / 5.13 ± 0.14 |
+| DRA-GRPO | 57.3 ± 3.8 | 70.6 ± 3.3 | 44.3 ± 5.1 | 0.0421 ± 0.0094 | 0.0645 ± 0.0149 | 4.45 ± 0.06 | 3.76 ± 0.09 / 3.72 ± 0.10 | 5.39 ± 0.19 / 5.28 ± 0.14 |
+| **CGFD-GRPO (Ours)** | **59.3 ± 6.5** | **75.5 ± 4.4** | **51.0 ± 6.2** | **0.0615 ± 0.0075** | **0.0931 ± 0.0112** | **5.22 ± 0.28** | **3.88 ± 0.13 / 3.83 ± 0.17** | **5.46 ± 0.16 / 5.35 ± 0.17** |
 
 ### 2. Difficulty-Monotonic Gain Law & Six-Benchmark Strategy Diversity
 
@@ -145,17 +153,17 @@ All **12 core LoRA adapters** (`r=16`, `alpha=32`, `lora_dropout=0.05`) across 3
 | Base Model | Method | Hugging Face Subfolder | Full MATH-500 p@1 / p@8 | MDiv | DeBERTa D@8 |
 | :--- | :--- | :--- | :---: | :---: | :---: |
 | `Qwen/Qwen3.5-4B` | Standard GRPO | [`qwen3.5-4b/standard-grpo`](https://huggingface.co/northwind-nlp/cgfd-grpo-lora-adapters/tree/main/qwen3.5-4b/standard-grpo) | 54.2 / 67.0 | 0.027 | 4.12 |
-| `Qwen/Qwen3.5-4B` | DRA-GRPO | [`qwen3.5-4b/dra-grpo`](https://huggingface.co/northwind-nlp/cgfd-grpo-lora-adapters/tree/main/qwen3.5-4b/dra-grpo) | 60.5 / 74.2 | 0.049 | 4.92 |
-| `Qwen/Qwen3.5-4B` | Global Ent (`0.005`) | [`qwen3.5-4b/global-ent-0.005`](https://huggingface.co/northwind-nlp/cgfd-grpo-lora-adapters/tree/main/qwen3.5-4b/global-ent-0.005) | 61.1 / 72.2 | 0.042 | 4.30 |
+| `Qwen/Qwen3.5-4B` | DRA-GRPO | [`qwen3.5-4b/dra-grpo`](https://huggingface.co/northwind-nlp/cgfd-grpo-lora-adapters/tree/main/qwen3.5-4b/dra-grpo) | 61.5 / 74.2 | 0.046 | 4.50 |
+| `Qwen/Qwen3.5-4B` | Global Ent (`0.005`) | [`qwen3.5-4b/global-ent-0.005`](https://huggingface.co/northwind-nlp/cgfd-grpo-lora-adapters/tree/main/qwen3.5-4b/global-ent-0.005) | 58.8 / 72.2 | 0.035 | 4.54 |
 | `Qwen/Qwen3.5-4B` | **CGFD-GRPO (Ours)** | **[`qwen3.5-4b/cgfd-grpo`](https://huggingface.co/northwind-nlp/cgfd-grpo-lora-adapters/tree/main/qwen3.5-4b/cgfd-grpo)** | **63.5 / 79.0** | **0.067** | **5.40** |
-| `microsoft/Phi-4-mini-instruct` | Standard GRPO | [`phi-4-mini/standard-grpo`](https://huggingface.co/northwind-nlp/cgfd-grpo-lora-adapters/tree/main/phi-4-mini/standard-grpo) | 60.4 / 73.6 | 0.042 | 3.75 |
-| `microsoft/Phi-4-mini-instruct` | DRA-GRPO | [`phi-4-mini/dra-grpo`](https://huggingface.co/northwind-nlp/cgfd-grpo-lora-adapters/tree/main/phi-4-mini/dra-grpo) | 54.4 / 71.2 | 0.055 | 4.02 |
-| `microsoft/Phi-4-mini-instruct` | Global Ent (`0.005`) | [`phi-4-mini/global-ent-0.005`](https://huggingface.co/northwind-nlp/cgfd-grpo-lora-adapters/tree/main/phi-4-mini/global-ent-0.005) | **61.0 / 74.4** | 0.048 | 4.04 |
-| `microsoft/Phi-4-mini-instruct` | **CGFD-GRPO (Ours)** | **[`phi-4-mini/cgfd-grpo`](https://huggingface.co/northwind-nlp/cgfd-grpo-lora-adapters/tree/main/phi-4-mini/cgfd-grpo)** | 59.0 / 74.2 | **0.056** | **4.43** |
-| `Qwen/Qwen3.5-9B` | Standard GRPO | [`qwen3.5-9b/standard-grpo`](https://huggingface.co/northwind-nlp/cgfd-grpo-lora-adapters/tree/main/qwen3.5-9b/standard-grpo) | 61.4 / 68.6 | 0.031 | 3.63 |
-| `Qwen/Qwen3.5-9B` | DRA-GRPO | [`qwen3.5-9b/dra-grpo`](https://huggingface.co/northwind-nlp/cgfd-grpo-lora-adapters/tree/main/qwen3.5-9b/dra-grpo) | 48.2 / 61.2 | 0.032 | 3.45 |
-| `Qwen/Qwen3.5-9B` | Global Ent (`0.005`) | [`qwen3.5-9b/global-ent-0.005`](https://huggingface.co/northwind-nlp/cgfd-grpo-lora-adapters/tree/main/qwen3.5-9b/global-ent-0.005) | **67.1 / 77.8** | 0.046 | 3.85 |
-| `Qwen/Qwen3.5-9B` | **CGFD-GRPO (Ours)** | **[`qwen3.5-9b/cgfd-grpo`](https://huggingface.co/northwind-nlp/cgfd-grpo-lora-adapters/tree/main/qwen3.5-9b/cgfd-grpo)** | 63.3 / 77.2 | **0.069** | **4.01** |
+| `microsoft/Phi-4-mini-instruct` | Standard GRPO | [`phi-4-mini/standard-grpo`](https://huggingface.co/northwind-nlp/cgfd-grpo-lora-adapters/tree/main/phi-4-mini/standard-grpo) | 59.4 / 77.2 | 0.042 | 4.15 |
+| `microsoft/Phi-4-mini-instruct` | DRA-GRPO | [`phi-4-mini/dra-grpo`](https://huggingface.co/northwind-nlp/cgfd-grpo-lora-adapters/tree/main/phi-4-mini/dra-grpo) | 53.8 / **78.4** | **0.061** | 4.09 |
+| `microsoft/Phi-4-mini-instruct` | Global Ent (`0.005`) | [`phi-4-mini/global-ent-0.005`](https://huggingface.co/northwind-nlp/cgfd-grpo-lora-adapters/tree/main/phi-4-mini/global-ent-0.005) | **60.0 / 78.4** | 0.048 | 4.37 |
+| `microsoft/Phi-4-mini-instruct` | **CGFD-GRPO (Ours)** | **[`phi-4-mini/cgfd-grpo`](https://huggingface.co/northwind-nlp/cgfd-grpo-lora-adapters/tree/main/phi-4-mini/cgfd-grpo)** | 58.0 / 78.2 | 0.056 | **4.43** |
+| `Qwen/Qwen3.5-9B` | Standard GRPO | [`qwen3.5-9b/standard-grpo`](https://huggingface.co/northwind-nlp/cgfd-grpo-lora-adapters/tree/main/qwen3.5-9b/standard-grpo) | 57.7 / 68.6 | 0.030 | 3.78 |
+| `Qwen/Qwen3.5-9B` | DRA-GRPO | [`qwen3.5-9b/dra-grpo`](https://huggingface.co/northwind-nlp/cgfd-grpo-lora-adapters/tree/main/qwen3.5-9b/dra-grpo) | 47.2 / 58.4 | 0.028 | 3.66 |
+| `Qwen/Qwen3.5-9B` | Global Ent (`0.005`) | [`qwen3.5-9b/global-ent-0.005`](https://huggingface.co/northwind-nlp/cgfd-grpo-lora-adapters/tree/main/qwen3.5-9b/global-ent-0.005) | **65.3 / 77.8** | 0.040 | 3.97 |
+| `Qwen/Qwen3.5-9B` | **CGFD-GRPO (Ours)** | **[`qwen3.5-9b/cgfd-grpo`](https://huggingface.co/northwind-nlp/cgfd-grpo-lora-adapters/tree/main/qwen3.5-9b/cgfd-grpo)** | 63.8 / 77.2 | **0.067** | **4.01** |
 
 ### Load Any Adapter in 6 Lines
 

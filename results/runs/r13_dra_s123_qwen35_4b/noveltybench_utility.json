@@ -1,0 +1,22 @@
+{
+  "run": "r13_dra_s123_qwen35_4b",
+  "n_prompts": 50,
+  "k_judged": 4,
+  "tau": 0.2,
+  "judges": {
+    "glm54": {
+      "raw_mean": 7.075757575757576,
+      "distinct_at_4": 1.76,
+      "dedup_util_at_4": 3.391666666666667,
+      "nb_util_p08_at_4": 3.707119843420656,
+      "distinct_ge7_at_4": 1.5
+    },
+    "kimi31": {
+      "raw_mean": 6.976190476190476,
+      "distinct_at_4": 1.6808510638297873,
+      "dedup_util_at_4": 3.265070921985816,
+      "nb_util_p08_at_4": 3.605346697675014,
+      "distinct_ge7_at_4": 1.3191489361702127
+    }
+  }
+}
