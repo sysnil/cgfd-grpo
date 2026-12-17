@@ -1,8 +1,15 @@
-import json, os, random
+import argparse
+import json
+import os
+import random
 from pathlib import Path
 from datasets import load_dataset, concatenate_datasets
 
-out_dir = Path.home() / 'acl2027-div-grpo' / 'data'
+ap = argparse.ArgumentParser(description='Prepare AMC23, AIME24, AIME25, Minerva Math, and OlympiadBench test sets.')
+ap.add_argument('--out_dir', type=str, default='data', help='Output directory for benchmark JSONL files')
+args = ap.parse_args()
+
+out_dir = Path(args.out_dir)
 out_dir.mkdir(parents=True, exist_ok=True)
 
 def save_jsonl(rows, path):

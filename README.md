@@ -191,7 +191,9 @@ model = PeftModel.from_pretrained(base_model, HF_REPO, subfolder=SUBFOLDER)
 
 ```bash
 python3 -m venv .venv && source .venv/bin/activate
-pip install -r requirements.txt
+pip install -r requirements.txt          # compatible minimum versions
+# Or install exact A100 experimental versions:
+# pip install -r requirements-lock.txt
 ```
 
 ### 2. Dataset Preparation
@@ -200,6 +202,11 @@ pip install -r requirements.txt
 python3 scripts/prepare_datasets.py --out_dir data
 python3 scripts/prepare_extra_math.py --out_dir data
 ```
+
+> **Reproducibility & Implementation Notes:**
+> - **Per-model archived hyperparameters** (exact match to `results/runs/*/run_config.json`): `div_lambda=0.4` across all three CGFD-GRPO main runs; `fork_entropy_coef=0.025` for `Qwen3.5-4B / 9B` and `0.015` for `Phi-4-mini` (handled automatically by `scripts/train_cgfd_grpo.sh`).
+> - **DRA-GRPO baseline (`--arm dra` vs. `--arm dra_density`)**: Archived runs in `results/runs/*_dra_*` used the correctness-gated multiplicative group-novelty variant (`--arm dra`); we also provide `--arm dra_density` implementing inverse-similarity-density weighting on $S^+$ (Chen et al., ACL 2026 Eq. 5).
+> - **Verifier & skeleton robustness fixes**: `src/math_utils.py` includes post-audit fixes for balanced nested `\boxed{...}` stripping, decimal fallback parsing, and dollar-wrapped `math_verify` calls (verified via `python3 -m unittest tests/test_math_utils.py`); `eval/eval_math500_full.py` supports `--force_rescore` to recompute metrics from saved raw completions.
 
 ### 3. Training (All 3 Models × Baselines & Ablations)
 

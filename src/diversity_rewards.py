@@ -52,6 +52,11 @@ class DiversityRewardManager:
 
     @staticmethod
     def _group_novelty(embs: np.ndarray) -> tuple[np.ndarray, float]:
+        """Compute bounded per-item semantic novelty in [0, 1].
+
+        Pairwise cosine similarities are clipped to [0, 1] so negative similarities
+        do not inflate distances beyond 1.0; novelty is 1 - mean_sim over j != i.
+        """
         n = len(embs)
         if n <= 1:
             return np.zeros(n, dtype=np.float32), 0.0
@@ -99,8 +104,20 @@ class DiversityRewardManager:
             if self.arm in ('standard', 'entropy', 'ours_no_div'):
                 rewards[start:end] = grp_acc
             elif self.arm == 'dra':
-                # DRA-GRPO baseline: group-level raw text diversity modulation
+                # Archived DRA-GRPO baseline variant: correctness-gated multiplicative
+                # modulation by group-level raw-text novelty (retained for archived reproduction).
                 rewards[start:end] = grp_acc * (1.0 + self.div_lambda * raw_nov_scaled)
+            elif self.arm == 'dra_density':
+                # Original inverse-similarity-density weighting on S+ (Chen et al., ACL 2026 Eq. 5):
+                # w_i = 1 / sum_{j in S+} max(0, e_i^T e_j), scaled to mean 1 within S+.
+                grp_r = grp_acc.copy()
+                if len(pos_idx) >= 2:
+                    pos_sim = np.clip(grp_raw[pos_idx] @ grp_raw[pos_idx].T, 0.0, 1.0)
+                    density = np.maximum(pos_sim.sum(axis=1), 1e-6)
+                    inv_w = 1.0 / density
+                    inv_w = inv_w / np.maximum(inv_w.mean(), 1e-6)
+                    grp_r[pos_idx] = inv_w.astype(np.float32)
+                rewards[start:end] = grp_r
             elif self.arm == 'ungated':
                 # Ablation: ungated diversity bonus (no correctness gate)
                 rewards[start:end] = grp_acc + self.div_lambda * raw_nov_scaled

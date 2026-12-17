@@ -89,13 +89,14 @@ def main():
     ap.add_argument('--prompt_batch_size', type=int, default=8)
     ap.add_argument('--math_temp', type=float, default=0.7)
     ap.add_argument('--seed', type=int, default=42)
+    ap.add_argument('--force_rescore', action='store_true', help='Recompute correctness, maj@8, and MDiv from saved generations even if summary exists')
     args = ap.parse_args()
 
     out_dir = Path(args.output_dir)
     summary_path = out_dir / 'math500_full_summary.json'
     full_gen_path = out_dir / 'math500_full_generations.jsonl'
-    if summary_path.exists():
-        print(f'[math500-full] Already complete: {out_dir.name}, skipping.', flush=True)
+    if summary_path.exists() and not args.force_rescore:
+        print(f'[math500-full] Already complete: {out_dir.name}, skipping (pass --force_rescore to recompute).', flush=True)
         return
 
     torch.manual_seed(args.seed + 500)
@@ -124,6 +125,24 @@ def main():
     )
 
     all_results = list(existing_rows)
+
+    if args.force_rescore and all_results:
+        print(f'[math500-full] --force_rescore active: recomputing correctness and maj@8 on {len(all_results)} cached problems...', flush=True)
+        for rec in all_results:
+            gens = rec['gens']
+            gold = rec['answer']
+            rec['corrects'] = [int(is_math_correct(g, gold) > 0.5) for g in gens]
+            extracted = [extract_answer(g) for g in gens]
+            non_empty = [a for a in extracted if a]
+            if non_empty:
+                maj_ans = Counter(non_empty).most_common(1)[0][0]
+                rec['maj_ok'] = int(is_math_correct(f'\\boxed{{{maj_ans}}}', gold) > 0.5)
+            else:
+                rec['maj_ok'] = 0
+        if len(all_results) == total_n:
+            with open(full_gen_path, 'w', encoding='utf-8') as f:
+                for rec in all_results:
+                    f.write(json.dumps(rec, ensure_ascii=False) + '\n')
 
     if start_idx < total_n:
         tokenizer = AutoTokenizer.from_pretrained(args.model_path, local_files_only=False)

@@ -1,8 +1,16 @@
-import json, os, random
+import argparse
+import json
+import os
+import random
 from pathlib import Path
 from datasets import load_dataset, concatenate_datasets
 
-out_dir = Path.home() / 'acl2027-div-grpo' / 'data'
+ap = argparse.ArgumentParser(description='Prepare MATH train/test, GSM8K, and NoveltyBench curated datasets.')
+ap.add_argument('--out_dir', type=str, default='data', help='Output directory for prepared JSONL files')
+ap.add_argument('--allow_dolly_fallback', action='store_true', help='Allow Dolly-15K fallback if NoveltyBench fails to load (disabled by default for strict paper reproduction)')
+args = ap.parse_args()
+
+out_dir = Path(args.out_dir)
 out_dir.mkdir(parents=True, exist_ok=True)
 
 def save_jsonl(rows, path):
@@ -118,7 +126,12 @@ try:
 except Exception as e:
     print(f'NoveltyBench not loaded ({e}), trying dolly-15k...')
 
-if len(cross_rows) < 60:
+if len(cross_rows) != 100:
+    if not args.allow_dolly_fallback:
+        raise RuntimeError(
+            f'Expected 100 curated NoveltyBench prompts for strict paper reproduction, got {len(cross_rows)}. '
+            'Check Hugging Face access to yimingzhang/novelty-bench or pass --allow_dolly_fallback.'
+        )
     dolly = load_dataset('databricks/databricks-dolly-15k', split='train')
     rng = random.Random(42)
     for cat in ['creative_writing', 'brainstorming', 'open_qa']:

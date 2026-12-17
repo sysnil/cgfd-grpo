@@ -59,37 +59,51 @@ def main():
     parser.add_argument('--model_path', type=str, required=True)
     parser.add_argument('--train_data', type=str, required=True)
     parser.add_argument('--output_dir', type=str, required=True)
-    parser.add_argument('--arm', type=str, required=True, choices=['standard', 'entropy', 'dra', 'ours', 'ours_no_fork', 'ours_no_div', 'ungated', 'ours_rand20', 'ours_bot20'])
+    parser.add_argument('--arm', type=str, required=True, choices=['standard', 'entropy', 'dra', 'dra_density', 'ours', 'ours_no_fork', 'ours_no_div', 'ungated', 'ours_rand20', 'ours_bot20'])
     parser.add_argument('--max_samples', type=int, default=2000)
-    parser.add_argument('--max_steps', type=int, default=200)
+    parser.add_argument('--max_steps', type=int, default=150)
     parser.add_argument('--num_generations', type=int, default=8)
     parser.add_argument('--per_device_train_batch_size', type=int, default=8)
     parser.add_argument('--generation_batch_size', type=int, default=32)
-    parser.add_argument('--gradient_accumulation_steps', type=int, default=4)
+    parser.add_argument('--gradient_accumulation_steps', type=int, default=2)
     parser.add_argument('--max_completion_length', type=int, default=768)
     parser.add_argument('--learning_rate', type=float, default=5e-5)
     parser.add_argument('--beta', type=float, default=0.01)
     parser.add_argument('--temperature', type=float, default=0.9)
-    parser.add_argument('--div_lambda', type=float, default=0.5)
+    parser.add_argument('--div_lambda', type=float, default=0.4, help='Diversity reward weight (0.4 in all paper CGFD/DRA main runs)')
     parser.add_argument('--div_norm_scale', type=float, default=0.25)
-    parser.add_argument('--entropy_coef', type=float, default=0.01)
-    parser.add_argument('--fork_entropy_coef', type=float, default=0.025)
+    parser.add_argument('--entropy_coef', type=float, default=0.005)
+    parser.add_argument('--fork_entropy_coef', type=float, default=0.025, help='0.025 for Qwen3.5-4B/9B; 0.015 for Phi-4-mini')
     parser.add_argument('--fork_quantile', type=float, default=0.20)
     parser.add_argument('--lora_r', type=int, default=16)
     parser.add_argument('--lora_alpha', type=int, default=32)
     parser.add_argument('--lora_target_modules', type=str, default='q_proj,k_proj,v_proj,o_proj,gate_proj,up_proj,down_proj')
-    parser.add_argument('--save_steps', type=int, default=100)
+    parser.add_argument('--save_steps', type=int, default=150)
     parser.add_argument('--save_total_limit', type=int, default=2)
     parser.add_argument('--epsilon_high', type=float, default=0.2)
     parser.add_argument('--embed_model', type=str, default='BAAI/bge-small-en-v1.5')
+    parser.add_argument('--report_to', type=str, default='none', help='Logging backend: none or tensorboard')
     parser.add_argument('--seed', type=int, default=42)
     parser.add_argument('--enable_thinking', action='store_true')
     args = parser.parse_args()
 
     out_dir = Path(args.output_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
+    meta = dict(vars(args))
+    try:
+        import subprocess, transformers, trl, peft
+        git_rev = subprocess.check_output(['git', 'rev-parse', '--short', 'HEAD'], stderr=subprocess.DEVNULL).decode().strip()
+        meta['_repro'] = {
+            'git_commit': git_rev,
+            'torch': torch.__version__,
+            'transformers': transformers.__version__,
+            'trl': trl.__version__,
+            'peft': peft.__version__,
+        }
+    except Exception:
+        pass
     with open(out_dir / 'run_config.json', 'w', encoding='utf-8') as f:
-        json.dump(vars(args), f, indent=2)
+        json.dump(meta, f, indent=2)
 
     print(f'[train_grpo] Starting arm={args.arm} model={args.model_path} out={args.output_dir}', flush=True)
     tokenizer = AutoTokenizer.from_pretrained(args.model_path, local_files_only=False)
@@ -160,7 +174,7 @@ def main():
         save_steps=args.save_steps,
         save_total_limit=args.save_total_limit,
         epsilon_high=args.epsilon_high,
-        report_to='tensorboard',
+        report_to=args.report_to,
         seed=args.seed,
         remove_unused_columns=False,
         log_completions=False,

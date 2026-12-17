@@ -83,7 +83,7 @@ def main():
     ap.add_argument('--adapter_path', type=str, default='')
     ap.add_argument('--output_dir', type=str, required=True)
     ap.add_argument('--data_dir', type=str, default='data')
-    ap.add_argument('--benchmarks', type=str, required=True, help='comma-separated: amc23,aime24,aime25,minerva,olympiad')
+    ap.add_argument('--benchmarks', type=str, default='amc23,aime24,aime25,minerva,olympiad', help='comma-separated: amc23,aime24,aime25,minerva,olympiad')
     ap.add_argument('--max_new_tokens', type=int, default=1024)
     ap.add_argument('--seq_batch_size', type=int, default=32)
     ap.add_argument('--temperature', type=float, default=0.7)
