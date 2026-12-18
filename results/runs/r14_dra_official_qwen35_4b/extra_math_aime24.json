@@ -1,0 +1,14 @@
+{
+  "benchmark": "aime24",
+  "run": "r14_dra_official_qwen35_4b",
+  "n_problems": 30,
+  "n_samples": 16,
+  "pass@1": 0.07083333333333333,
+  "pass@8": 0.22444444444444445,
+  "pass@16": 0.26666666666666666,
+  "maj@n": 0.26666666666666666,
+  "MDiv": 0.05864773451217583,
+  "n_probs_with_ge2_correct": 7,
+  "all_raw_cos_dist": 0.06742299807568392,
+  "elapsed_sec": 870.2
+}

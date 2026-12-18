@@ -4,7 +4,7 @@
 # Usage:
 #   bash scripts/train_cgfd_grpo.sh <model_tag: qwen4b|phi4|qwen9b> <arm> [max_steps=150] [output_dir] [seed=42]
 # Supported arms:
-#   ours | standard | dra | dra_density | entropy | clip_higher | ours_no_div | ours_no_fork | ungated | ours_rand20 | ours_bot20
+#   ours | standard | dra | entropy | clip_higher | ours_no_div | ours_no_fork | ungated | ours_rand20 | ours_bot20
 set -euo pipefail
 
 MODEL_TAG="${1:-qwen4b}"

@@ -1,0 +1,14 @@
+{
+  "benchmark": "aime24",
+  "run": "r14_dra_official_phi4_mini",
+  "n_problems": 30,
+  "n_samples": 16,
+  "pass@1": 0.05625,
+  "pass@8": 0.14210308210308212,
+  "pass@16": 0.16666666666666666,
+  "maj@n": 0.1,
+  "MDiv": 0.053562302608042955,
+  "n_probs_with_ge2_correct": 4,
+  "all_raw_cos_dist": 0.08363285697996617,
+  "elapsed_sec": 798.7
+}

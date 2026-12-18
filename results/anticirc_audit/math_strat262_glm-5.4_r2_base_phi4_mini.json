@@ -1,6 +1,6 @@
 {
   "run": "r2_base_phi4_mini",
-  "n_valid": 126,
+  "n_valid": 127,
   "records": [
     {
       "id": "math500_1",
@@ -277,6 +277,21 @@
           5,
           6,
           7
+        ]
+      ],
+      "num_distinct": 1
+    },
+    {
+      "id": "math500_173",
+      "level": 5,
+      "n_correct": 5,
+      "groups": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4
         ]
       ],
       "num_distinct": 1

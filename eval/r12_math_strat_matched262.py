@@ -25,7 +25,7 @@ FAMILIES = {
         "r1_base_qwen35_4b",
         "r1_standard_qwen35_4b",
         "r4_cliphigh_qwen35_4b",
-        "r1_dra_qwen35_4b",
+        "r14_dra_official_qwen35_4b",
         "r2_ent005_qwen35_4b",
         "r1_ours_qwen35_4b",
     ],

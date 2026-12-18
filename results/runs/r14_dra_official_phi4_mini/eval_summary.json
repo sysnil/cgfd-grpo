@@ -1,0 +1,30 @@
+{
+  "model_path": "microsoft/Phi-4-mini-instruct",
+  "adapter_path": "results/runs/r14_dra_official_phi4_mini/final_adapter",
+  "elapsed_sec": 2025.9,
+  "math": {
+    "n": 200,
+    "k": 8,
+    "pass@1": 0.564375,
+    "pass@4": 0.7377857142857143,
+    "pass@8": 0.785,
+    "maj@8": 0.67,
+    "all_raw_cos_dist": 0.06942970464937388,
+    "correct_skel_cos_dist": 0.057240767147520494,
+    "mean_char_len": 1059.173125
+  },
+  "cross_domain": {
+    "n": 100,
+    "k": 8,
+    "distinct_1": 0.3898351344757058,
+    "distinct_2": 0.6727109275085056,
+    "distinct_3": 0.7861177671766459,
+    "self_bleu4": 0.36301183214532834,
+    "sem_cos_dist": 0.1568204426765442,
+    "clusters_t20": 2.19,
+    "clusters_t25": 1.7,
+    "cluster_entropy_t20": 0.45896978025609064,
+    "cluster_entropy_t25": 0.285224828082848,
+    "cross_prompt_cos_sim": 0.5178419351577759
+  }
+}

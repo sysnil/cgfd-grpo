@@ -1,6 +1,6 @@
 {
   "run": "r1_standard_qwen35_4b",
-  "n_valid": 120,
+  "n_valid": 121,
   "records": [
     {
       "id": "math500_1",
@@ -429,6 +429,28 @@
         ]
       ],
       "num_distinct": 1
+    },
+    {
+      "id": "math500_216",
+      "level": 4,
+      "n_correct": 8,
+      "groups": [
+        [
+          0,
+          1,
+          3,
+          4,
+          7
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          6
+        ]
+      ],
+      "num_distinct": 3
     },
     {
       "id": "math500_220",

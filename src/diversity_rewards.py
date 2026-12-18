@@ -104,20 +104,12 @@ class DiversityRewardManager:
             if self.arm in ('standard', 'entropy', 'ours_no_div'):
                 rewards[start:end] = grp_acc
             elif self.arm == 'dra':
-                # Archived DRA-GRPO baseline variant: correctness-gated multiplicative
-                # modulation by group-level raw-text novelty (retained for archived reproduction).
-                rewards[start:end] = grp_acc * (1.0 + self.div_lambda * raw_nov_scaled)
-            elif self.arm == 'dra_density':
-                # Original inverse-similarity-density weighting on S+ (Chen et al., ACL 2026 Eq. 5):
-                # w_i = 1 / sum_{j in S+} max(0, e_i^T e_j), scaled to mean 1 within S+.
-                grp_r = grp_acc.copy()
-                if len(pos_idx) >= 2:
-                    pos_sim = np.clip(grp_raw[pos_idx] @ grp_raw[pos_idx].T, 0.0, 1.0)
-                    density = np.maximum(pos_sim.sum(axis=1), 1e-6)
-                    inv_w = 1.0 / density
-                    inv_w = inv_w / np.maximum(inv_w.mean(), 1e-6)
-                    grp_r[pos_idx] = inv_w.astype(np.float32)
-                rewards[start:end] = grp_r
+                # Official DRA-GRPO (Chen et al., Findings of ACL 2026 / xiwenc1/DRA-GRPO):
+                # S = E @ E.T (L2-normalized cosine similarity); w_i = 1 / (sum_j S_ij + 1e-6); R_i = acc_i * w_i
+                sim_mat = grp_raw @ grp_raw.T
+                row_sum = sim_mat.sum(axis=1)
+                div_w = 1.0 / np.maximum(row_sum + 1e-6, 1e-6)
+                rewards[start:end] = grp_acc * div_w.astype(np.float32)
             elif self.arm == 'ungated':
                 # Ablation: ungated diversity bonus (no correctness gate)
                 rewards[start:end] = grp_acc + self.div_lambda * raw_nov_scaled

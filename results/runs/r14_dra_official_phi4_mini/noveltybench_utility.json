@@ -1,0 +1,22 @@
+{
+  "run": "r14_dra_official_phi4_mini",
+  "n_prompts": 50,
+  "k_judged": 4,
+  "tau": 0.2,
+  "judges": {
+    "glm54": {
+      "raw_mean": 7.176136363636363,
+      "distinct_at_4": 1.6734693877551021,
+      "dedup_util_at_4": 3.191326530612245,
+      "nb_util_p08_at_4": 3.5765674833619077,
+      "distinct_ge7_at_4": 1.4285714285714286
+    },
+    "kimi31": {
+      "raw_mean": 7.174418604651163,
+      "distinct_at_4": 1.66,
+      "dedup_util_at_4": 3.208333333333333,
+      "nb_util_p08_at_4": 3.5480788919000292,
+      "distinct_ge7_at_4": 1.32
+    }
+  }
+}

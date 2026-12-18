@@ -59,7 +59,7 @@ def main():
     parser.add_argument('--model_path', type=str, required=True)
     parser.add_argument('--train_data', type=str, required=True)
     parser.add_argument('--output_dir', type=str, required=True)
-    parser.add_argument('--arm', type=str, required=True, choices=['standard', 'entropy', 'dra', 'dra_density', 'ours', 'ours_no_fork', 'ours_no_div', 'ungated', 'ours_rand20', 'ours_bot20'])
+    parser.add_argument('--arm', type=str, required=True, choices=['standard', 'entropy', 'dra', 'ours', 'ours_no_fork', 'ours_no_div', 'ungated', 'ours_rand20', 'ours_bot20'])
     parser.add_argument('--max_samples', type=int, default=2000)
     parser.add_argument('--max_steps', type=int, default=150)
     parser.add_argument('--num_generations', type=int, default=8)

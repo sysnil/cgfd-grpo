@@ -1,6 +1,6 @@
 {
   "run": "r3_standard_qwen35_9b",
-  "n_valid": 129,
+  "n_valid": 132,
   "records": [
     {
       "id": "math500_1",
@@ -451,6 +451,24 @@
     },
     {
       "id": "math500_215",
+      "level": 4,
+      "n_correct": 8,
+      "groups": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      ],
+      "num_distinct": 1
+    },
+    {
+      "id": "math500_216",
       "level": 4,
       "n_correct": 8,
       "groups": [
@@ -1231,6 +1249,41 @@
         ]
       ],
       "num_distinct": 2
+    },
+    {
+      "id": "math500_354",
+      "level": 4,
+      "n_correct": 8,
+      "groups": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      ],
+      "num_distinct": 1
+    },
+    {
+      "id": "math500_356",
+      "level": 5,
+      "n_correct": 7,
+      "groups": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "num_distinct": 1
     },
     {
       "id": "math500_357",

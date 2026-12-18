@@ -17,7 +17,7 @@ CORE_RUNS = [
     "r1_base_qwen35_4b",
     "r1_standard_qwen35_4b",
     "r4_cliphigh_qwen35_4b",
-    "r1_dra_qwen35_4b",
+    "r14_dra_official_qwen35_4b",
     "r2_ent005_qwen35_4b",
     "r2_ablate_no_div_qwen35_4b",
     "r2_ablate_no_fork_qwen35_4b",
@@ -26,13 +26,13 @@ CORE_RUNS = [
     # Phi-4-mini (5 arms)
     "r2_base_phi4_mini",
     "r2_standard_phi4_mini",
-    "r2_dra_phi4_mini",
+    "r14_dra_official_phi4_mini",
     "r2_ent005_phi4_mini",
     "r2_ours_phi4_mini",
     # Qwen3.5-9B (5 arms)
     "r3_base_qwen35_9b",
     "r3_standard_qwen35_9b",
-    "r3_dra_qwen35_9b",
+    "r14_dra_official_qwen35_9b",
     "r3_ent005_qwen35_9b",
     "r3_ours_qwen35_9b",
     # Tier 2 MPNet-train (if completed)
@@ -43,7 +43,7 @@ MATH_AUDIT_RUNS = [
     "r1_base_qwen35_4b",
     "r1_standard_qwen35_4b",
     "r4_cliphigh_qwen35_4b",
-    "r1_dra_qwen35_4b",
+    "r14_dra_official_qwen35_4b",
     "r2_ent005_qwen35_4b",
     "r2_ablate_no_div_qwen35_4b",
     "r1_ours_qwen35_4b",

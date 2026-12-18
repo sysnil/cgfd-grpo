@@ -46,7 +46,7 @@ ARMS = [
     ("qwen9b", "r3_ours_qwen35_9b", True),
     # Remaining key baselines + MPNet-train v2
     ("qwen4b", "r8_ours_mpnet_v2_qwen35_4b", True),
-    ("qwen4b", "r1_dra_qwen35_4b", True),
+    ("qwen4b", "r14_dra_official_qwen35_4b", True),
     ("qwen4b", "r2_ent005_qwen35_4b", True),
     ("phi4", "r2_ent005_phi4_mini", True),
     ("qwen9b", "r3_ent005_qwen35_9b", True),

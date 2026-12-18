@@ -1,0 +1,14 @@
+{
+  "benchmark": "minerva",
+  "run": "r14_dra_official_phi4_mini",
+  "n_problems": 272,
+  "n_samples": 8,
+  "pass@1": 0.2104779411764706,
+  "pass@8": 0.39705882352941174,
+  "pass@16": null,
+  "maj@n": 0.27205882352941174,
+  "MDiv": 0.06301485239269419,
+  "n_probs_with_ge2_correct": 90,
+  "all_raw_cos_dist": 0.06818112580324798,
+  "elapsed_sec": 3397.6
+}
